@@ -1,0 +1,22 @@
+@media (max-width: 576px){
+    nav .container-fluid,
+    #main .container-fluid{
+        padding-inline: 20px ;
+    }
+}
+@media (min-width: 576px) and (max-width:1400px){
+    nav .container-fluid,
+    #main .container-fluid{
+        padding-inline: 20px ;
+    }
+}
+@media (min-width: 768px) and (max-width: 992px){
+    
+}
+ @media (min-width:992px) and (max-width: 1200px){
+     
+    
+ }
+ @media (min-width:1200px) and (max-width: 1400px){
+ 
+ }
